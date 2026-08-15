@@ -1,3 +1,4 @@
 1. Git tracks changes in a working directory.
 2. Staging area holds changes before commit.
 3. Commit history shows project's timeline.
+4. git add stages changes, git commit saves them locally, git push uploads to GitHub.
